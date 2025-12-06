@@ -1,0 +1,19 @@
+sequence_id: "07"
+
+data_root: "C:/Users/shrav/Desktop/Final_Project_CS4331"
+image_dir: "07/image_0"
+calib_file: "07/calib.txt"
+
+camera:
+  fx: 718.856
+  fy: 718.856
+  cx: 607.1928
+  cy: 185.2157
+
+vo:
+  use_pnp: true
+  max_frames: 500
+
+smoothing:
+  enable: true
+  alpha: 0.1
